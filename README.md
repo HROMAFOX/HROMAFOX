@@ -63,9 +63,9 @@
 
 * Project Architecture: Event-Driven Systems | Modular Plugin Development | Webhooks ⚙️-->
 
-**[ CONNECT & PROJECTS ]**
+<!-- **[ CONNECT & PROJECTS ]**
 
-<!-- 🔗 FGH STUDIO: https://fghstudio.eu-->
+🔗 FGH STUDIO: https://fghstudio.eu-->
 
 
 <!-- 👋 Hi, I’m HROMAFOX
