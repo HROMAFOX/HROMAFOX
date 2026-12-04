@@ -65,7 +65,7 @@
 
 **[ CONNECT & PROJECTS ]**
 
-🔗 FGH STUDIO: https://fghstudio.eu
+<!-- 🔗 FGH STUDIO: https://fghstudio.eu-->
 
 
 <!-- 👋 Hi, I’m HROMAFOX
